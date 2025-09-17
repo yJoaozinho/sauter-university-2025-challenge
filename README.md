@@ -50,3 +50,10 @@ Agente que tira dúvidas sobre a sauter, consultando o site da Sauter (sauter.di
 - modelo spotify 
 
 - Geral de dados 
+
+## Participantes
+- Miriã kelly da silva santos
+- Gabrielly Vieira de Macêdo
+- João Venícius da Silva Melo
+- Maria Luiza Marques da Silva
+- Kévna Tenório Brito Cavalcanti
